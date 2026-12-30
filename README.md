@@ -1,3 +1,5 @@
+This project now lives in [signal-to-action-router](https://github.com/rubianaseem/signal-to-action-router/tree/main/01-revenue-signal-router). This repository is archived and kept for history.
+
 # Revenue Signal Router
 
 **Turns product, web, intent and CRM signals into routed, explained actions. Each account is resolved deterministically and scored by versioned rules. Its brief cites the exact events behind it, and nothing reaches the (mock) CRM until a named person approves the plan's SHA-256.**
